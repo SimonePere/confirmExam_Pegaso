@@ -17,11 +17,11 @@ REQUISITI: pip install requests windows-toasts
 # ============================================================
 
 CREDENZIALI_LOGIN = {
-    "username": "inserisci_il_tuo_username",   # es. "smele_0312500991"
+    "username": "inserisci_il_tuo_username",   # es. "pippo_313152279"
     "password": "inserisci_la_tua_password",   # es. "abc12345"
     "grant_type": "password",
     "client_id": 4,
-    "client_secret": "x4KFuQnc95bjsmFPV9CbgvEtKEKRFkMGvkdpRNrC",
+    "client_secret": "inserisci_il_tuo_client_secret", # es. "djhiieigf4777436ciei!nfueuvniorph8mvcyu%"
     "scope": "*"
 }
 
@@ -33,8 +33,8 @@ CREDENZIALI_LOGIN = {
 #
 # ============================================================
 
-TELEGRAM_BOT_TOKEN = "inserisci_il_token_del_tuo_bot"   # es. "8729226963:AAFCiF8mD..."
-TELEGRAM_CHAT_ID   = "inserisci_il_tuo_chat_id"         # es. "229685226"
+TELEGRAM_BOT_TOKEN = "inserisci_il_token_del_tuo_bot"   # es. "12345btv4185mdtbn..."
+TELEGRAM_CHAT_ID   = "inserisci_il_tuo_chat_id"         # es. "147554862"
 
 
 # ============================================================
@@ -68,7 +68,7 @@ TELEGRAM_CHAT_ID   = "inserisci_il_tuo_chat_id"         # es. "229685226"
 #     Metodo A per uno, Metodo B per un altro:
 #       ESAMI_DA_MONITORARE = [
 #           {"nome": "Algebra",  "course_code": "0312506MAT02NM"},
-#           {"nome": "Analisi",  "exam_id": 4309396},
+#           {"nome": "Analisi",  "exam_id": 4301125},
 #       ]
 #
 # ============================================================
